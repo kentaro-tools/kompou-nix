@@ -1,4 +1,4 @@
-# kompou-flake
+# kompou-nix
 
 An unofficial Nix flake for the [Kompou CLI](https://github.com/cocotone/kompou).
 
@@ -7,19 +7,19 @@ An unofficial Nix flake for the [Kompou CLI](https://github.com/cocotone/kompou)
 ### Run directly
 
 ```sh
-nix run github:szkkng/kompou-flake -- --version
+nix run github:kentaro-tools/kompou-nix -- --version
 ```
 
 ### Install into a profile
 
 ```sh
-nix profile add github:szkkng/kompou-flake
+nix profile add github:kentaro-tools/kompou-nix
 ```
 
 ### Add to your own flake
 
 ```nix
-inputs.kompou.url = "github:szkkng/kompou-flake";
+inputs.kompou.url = "github:kentaro-tools/kompou-nix";
 ```
 
 Use `kompou.packages.${system}.default` in your development shell.
