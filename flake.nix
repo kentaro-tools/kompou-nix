@@ -4,7 +4,7 @@
   inputs.nixpkgs.url = "github:NixOS/nixpkgs/nixpkgs-26.11";
 
   outputs =
-    { self, nixpkgs }:
+    { nixpkgs, ... }:
     let
       inherit (nixpkgs) lib;
 
@@ -40,7 +40,5 @@
           default = kompou;
         }
       );
-
-      checks = lib.mapAttrs (_: packages: { inherit (packages) kompou; }) self.packages;
     };
 }

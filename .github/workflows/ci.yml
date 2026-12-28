@@ -1,4 +1,4 @@
-name: Check
+name: CI
 
 on:
   pull_request:
@@ -10,7 +10,7 @@ permissions:
   contents: read
 
 jobs:
-  check:
+  build:
     strategy:
       fail-fast: false
       matrix:
@@ -22,4 +22,4 @@ jobs:
         with:
           persist-credentials: false
       - uses: cachix/install-nix-action@v32.1.1
-      - run: nix flake check --no-update-lock-file --print-build-logs
+      - run: nix build --no-link --no-update-lock-file --print-build-logs
