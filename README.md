@@ -1,6 +1,6 @@
 # kompou-nix
 
-An unofficial Nix flake for the [Kompou CLI](https://github.com/cocotone/kompou).
+An unofficial Nix package for the [Kompou CLI](https://github.com/cocotone/kompou).
 
 ## Usage
 
