@@ -43,6 +43,10 @@ stdenvNoCC.mkDerivation {
   doInstallCheck = true;
   postInstallCheck = ''
     "$out/bin/kompou" build examples/hello/installer.ts -o "$TMPDIR/hello.msi"
+    "$out/bin/kompou" build examples/full/installer.ts -o "$TMPDIR/full.msi"
+    for target in msi pkg dmg; do
+      "$out/bin/kompou" build examples/audio-plugin/installer.ts --target "$target" -o "$TMPDIR/audio-plugin.$target"
+    done
   '';
 
   meta = {
