@@ -23,7 +23,7 @@
       "matchDepNames": ["cocotone/kompou"],
       "matchUpdateTypes": ["major", "minor", "patch"],
       "automerge": true,
-      "automergeStrategy": "rebase",
+      "automergeStrategy": "squash",
       "platformAutomerge": false
     },
     {
